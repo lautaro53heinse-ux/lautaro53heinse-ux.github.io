@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b10">
+  <title>Taken From Rest | Prototipo demo</title>
+  <meta name="description" content="Conoce y descarga el prototipo demo de Taken From Rest.">
+
+  <style>
+    :root {
+      --bg: #080b10;
+      --panel: rgba(17, 23, 32, .88);
+      --panel-2: rgba(22, 30, 42, .72);
+      --cyan: #12cfff;
+      --cyan-soft: #83eaff;
+      --white: #f4f8fc;
+      --muted: #aab6c5;
+      --line: rgba(18, 207, 255, .24);
+      --shadow: 0 18px 55px rgba(0,0,0,.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--white);
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(0,174,255,.16), transparent 34rem),
+        radial-gradient(ellipse at 88% 42%, rgba(0,110,160,.12), transparent 32rem),
+        linear-gradient(145deg, #080b10, #10151d 55%, #07090d);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: var(--cyan-soft); text-decoration: none; }
+    a:hover { color: white; }
+
+    .wrap {
+      width: min(820px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 28px 0;
+    }
+
+    .back-link {
+      display: inline-flex;
+      margin-bottom: 24px;
+      font-weight: 700;
+    }
+
+    .panel {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(24px, 6vw, 48px);
+      border: 1px solid rgba(255,255,255,.07);
+      border-left: 2px solid var(--cyan);
+      border-radius: 14px;
+      background: linear-gradient(145deg, var(--panel), var(--panel-2));
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 12px 0;
+      font-size: clamp(2rem, 7vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: -.05em;
+    }
+
+    .description {
+      max-width: 600px;
+      margin: 0 0 26px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .instructions {
+      margin: 0 0 26px;
+    }
+
+    .instructions h2 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+    }
+
+    .instructions ol {
+      margin: 0;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    .instructions li + li { margin-top: 6px; }
+
+    .instructions code {
+      padding: 2px 6px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      color: var(--cyan-soft);
+      background: rgba(18,207,255,.07);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 9px;
+      color: #041018;
+      background: linear-gradient(110deg, #12cfff, #8cecff);
+      font-weight: 750;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      color: #041018;
+      box-shadow: 0 0 24px rgba(18,207,255,.25);
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <a class="back-link" href="index.html#proyectos">← Volver a proyectos</a>
+
+    <section class="panel" aria-labelledby="project-title">
+      <div class="eyebrow">Prototipo demo</div>
+      <h1 id="project-title">Taken From Rest</h1>
+      <p class="description">
+        Esta es una versión inicial de la idea del videojuego Taken From Rest. El prototipo está hecho en Pygame y, por ahora, se ejecuta desde VS Code.
+      </p>
+      <div class="instructions">
+        <h2>¿Cómo lo ejecuto?</h2>
+        <ol>
+          <li>Descarga y descomprime el prototipo.</li>
+          <li>Abre la carpeta del proyecto en VS Code.</li>
+          <li>Abre la terminal integrada e instala Pygame con <code>python -m pip install pygame</code>.</li>
+          <li>Abre <code>Game.py</code> y selecciona «Ejecutar archivo de Python».</li>
+        </ol>
+      </div>
+      <a class="button" href="https://github.com/lautaro53heinse-ux/lautaro53heinse-ux.github.io/raw/refs/heads/main/Taken%20From%20Rest.zip">
+        Descargar prototipo demo <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

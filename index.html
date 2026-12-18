@@ -227,6 +227,20 @@
       pointer-events: none;
     }
 
+    .project-card {
+      display: block;
+      color: inherit;
+      transition: transform .2s, border-color .2s, box-shadow .2s;
+    }
+
+    .project-card:hover,
+    .project-card:focus-visible {
+      color: inherit;
+      border-color: var(--line);
+      box-shadow: 0 18px 55px rgba(0,0,0,.42), 0 0 24px rgba(18,207,255,.13);
+      transform: translateY(-2px);
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0,1fr));
@@ -383,6 +397,12 @@
             <span class="status">En desarrollo</span>
             <p class="muted">Proyecto de videojuego actualmente en desarrollo.</p>
           </article>
+          <a class="panel project-card" href="taken-from-rest.html" aria-label="Ver el prototipo demo de Taken From Rest">
+            <h3 class="project-title">Taken From Rest — Prototipo inicial</h3>
+            <span class="status">Prototipo demo</span>
+            <p class="muted">Una primera versión de prueba del videojuego Taken From Rest.</p>
+            <span class="novel-link">Ver prototipo demo ↗</span>
+          </a>
         </div>
       </section>
 
